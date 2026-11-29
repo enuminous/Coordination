@@ -1,0 +1,84 @@
+{
+  "scope": "13 indexed upstream Lean files matching import Mathlib; incomplete network inventory",
+  "kernel": "NOT RUN",
+  "sources": [
+    {
+      "repository": "Emergentology",
+      "indexed_commit": "c728fb66c36df482b784f8a9482ff7db585056c0",
+      "path": "Emergentology/Core.lean",
+      "archive": "sources/Emergentology/Emergentology/Core.lean"
+    },
+    {
+      "repository": "Oroboros",
+      "indexed_commit": "64650a1dc578ed2e89dfd5951a4757cf9be32703",
+      "path": "RequestProject/Main.lean",
+      "archive": "sources/Oroboros/RequestProject/Main.lean"
+    },
+    {
+      "repository": "Oroboros",
+      "indexed_commit": "64650a1dc578ed2e89dfd5951a4757cf9be32703",
+      "path": "formal/Oroboros.lean",
+      "archive": "sources/Oroboros/formal/Oroboros.lean"
+    },
+    {
+      "repository": "Alchemy-of-Emergence",
+      "indexed_commit": "726683ebc0086ca0b4a5ae52d1632cfa52613acd",
+      "path": "formal/AlchemyHarmonics.lean",
+      "archive": "sources/Alchemy-of-Emergence/formal/AlchemyHarmonics.lean"
+    },
+    {
+      "repository": "papers",
+      "indexed_commit": "4be47c997d5c2ccca41dbbf29c0675795f1dcee1",
+      "path": "formal/efmw-local-repair/Core.lean",
+      "archive": "sources/papers/formal/efmw-local-repair/Core.lean"
+    },
+    {
+      "repository": "papers",
+      "indexed_commit": "4be47c997d5c2ccca41dbbf29c0675795f1dcee1",
+      "path": "formal/bsd-parity/BSDImprovements/FiniteCurve.lean",
+      "archive": "sources/papers/formal/bsd-parity/BSDImprovements/FiniteCurve.lean"
+    },
+    {
+      "repository": "papers",
+      "indexed_commit": "4be47c997d5c2ccca41dbbf29c0675795f1dcee1",
+      "path": "formal/bsd-parity/BSDImprovements/JoinedPrimes.lean",
+      "archive": "sources/papers/formal/bsd-parity/BSDImprovements/JoinedPrimes.lean"
+    },
+    {
+      "repository": "papers",
+      "indexed_commit": "4be47c997d5c2ccca41dbbf29c0675795f1dcee1",
+      "path": "research/efmw-c1-rel-001/sources/constants/Core.lean",
+      "archive": "sources/papers/research/efmw-c1-rel-001/sources/constants/Core.lean"
+    },
+    {
+      "repository": "papers",
+      "indexed_commit": "4be47c997d5c2ccca41dbbf29c0675795f1dcee1",
+      "path": "research/rotation-convergence-001/RotationBridge.lean",
+      "archive": "sources/papers/research/rotation-convergence-001/RotationBridge.lean"
+    },
+    {
+      "repository": "Oroboros",
+      "indexed_commit": "64650a1dc578ed2e89dfd5951a4757cf9be32703",
+      "path": "RequestProject/Oroboros.lean",
+      "archive": "sources/Oroboros/RequestProject/Oroboros.lean"
+    },
+    {
+      "repository": "papers",
+      "indexed_commit": "4be47c997d5c2ccca41dbbf29c0675795f1dcee1",
+      "path": "formal/bsd-parity/BSDImprovements/FixedInvariants.lean",
+      "archive": "sources/papers/formal/bsd-parity/BSDImprovements/FixedInvariants.lean"
+    },
+    {
+      "repository": "papers",
+      "indexed_commit": "4be47c997d5c2ccca41dbbf29c0675795f1dcee1",
+      "path": "formal/efmw-local-repair/lakefile.lean",
+      "archive": "sources/papers/formal/efmw-local-repair/lakefile.lean"
+    },
+    {
+      "repository": "papers",
+      "indexed_commit": "4be47c997d5c2ccca41dbbf29c0675795f1dcee1",
+      "path": "formal/bsd-parity/BSDImprovements/CurveImage.lean",
+      "archive": "sources/papers/formal/bsd-parity/BSDImprovements/CurveImage.lean"
+    }
+  ]
+}
