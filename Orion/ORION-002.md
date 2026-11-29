@@ -1,0 +1,6 @@
+# ORION-002
+Current Blueprint definitions supplied November 29 supersede provisional interfaces. Human is membrane, not CRP; shell 12 is body, CRP 0 consciousness, Filter 6 mind and intent. Standing rather than address determines rendering. GPS is local coordinate; avatar is five-layer local rendering. J=3 baseline, J=5 augmented, ~3.08 wall threshold are interpretive.
+
+Standing.lean models standing as a two-valued rendering label, not actual geometric truth. Coarse map is inherited diagnostic, not canonical avatar projection. Positive drive assumes nonnegative intent. Threshold algebra is not a dynamical threshold proof. No claim that zero drive destroys the universe. Exact membrane geometry, rendering map, GPS semantics and corrected oscillator replay remain open.
+
+Kernel status: NOT RUN pending CI receipt.
