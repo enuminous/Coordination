@@ -8,3 +8,6 @@ Kernel status: NOT RUN pending CI receipt.
 ## Living Blueprint reference
 
 Supplied by the user on 2026-11-29: https://tri-sphere-text.abethjones.workers.dev/ . Live content could not be fetched during this update; no version, digest or correspondence to the archived definitions is asserted. Treat as a reference for future source reconciliation.
+
+## Mandatory live-source preflight
+Before any Beth/Orion/Tri-Sphere formalization, simulation, audit or publication, retrieve the living Blueprint at https://tri-sphere-text.abethjones.workers.dev/ and reconcile current definitions against the frozen inputs. Record retrieval time, digest where possible, and changed assumptions. Preserve historical results. If retrieval fails, explicitly flag stale-source risk and do not claim current-Blueprint validation.
