@@ -96,3 +96,7 @@ Original coordination record: https://github.com/enuminous/EFMW/tree/a5ee2dfa407
 Submit narrowly scoped issues or pull requests with source commit, declaration, assumptions, proposed correspondence and reproducible evidence. Distinguish conjecture, source inspection, kernel verification and empirical validation. Preserve counterexamples and negative results. No license is asserted here beyond the repository's actual licensing records.
 
 **Monolithic LLC · One theorem at a time.**
+
+## Archived Lean sources
+
+[Source manifest](sources/manifest.json) · [Source tree](sources/). Thirteen indexed upstream Lean files have been copied under repository-specific paths. These are preserved snapshots, not a merged build. Imports and toolchains remain unresolved; the search is not exhaustive. Original source ownership remains upstream.
