@@ -1,0 +1,36 @@
+name: Orion 002 kernel
+on:
+  push:
+    paths: ['Orion/Standing.lean', '.github/workflows/orion-002.yml']
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: false
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+      - name: Prepare isolated Mathlib project
+        run: |
+          elan toolchain install leanprover/lean4:v4.19.0
+          mkdir -p /tmp/orion-kernel
+          cd /tmp/orion-kernel
+          echo leanprover/lean4:v4.19.0 > lean-toolchain
+          printf 'import Lake\nopen Lake DSL\npackage orionKernel\nrequire mathlib from git "https://github.com/leanprover-community/mathlib4.git" @ "v4.19.0"\n' > lakefile.lean
+          lake update
+          lake exe cache get
+          cp "$GITHUB_WORKSPACE/Orion/Standing.lean" Standing.lean
+          for t in standing_not_address address_independence filter_not_crp filter_not_shell mirror_filter coarse_loss coarse_not_injective drive_floor drive_positive baseline augmented threshold_algebra indistinguishable common_bias; do echo "#print axioms Orion002.$t" >> Standing.lean; done
+          set -o pipefail
+          lake env lean -DwarningAsError=true Standing.lean | tee kernel.log
+          if grep -E 'sorryAx|Lean.ofReduceBool' kernel.log; then exit 1; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: orion-kernel
+          path: /tmp/orion-kernel/kernel.log
