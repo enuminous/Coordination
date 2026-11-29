@@ -4,3 +4,7 @@ Current Blueprint definitions supplied November 29 supersede provisional interfa
 Standing.lean models standing as a two-valued rendering label, not actual geometric truth. Coarse map is inherited diagnostic, not canonical avatar projection. Positive drive assumes nonnegative intent. Threshold algebra is not a dynamical threshold proof. No claim that zero drive destroys the universe. Exact membrane geometry, rendering map, GPS semantics and corrected oscillator replay remain open.
 
 Kernel status: NOT RUN pending CI receipt.
+
+## Living Blueprint reference
+
+Supplied by the user on 2026-11-29: https://tri-sphere-text.abethjones.workers.dev/ . Live content could not be fetched during this update; no version, digest or correspondence to the archived definitions is asserted. Treat as a reference for future source reconciliation.
