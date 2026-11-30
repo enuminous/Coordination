@@ -11,7 +11,9 @@ def render : Standing → Rendering
   | .ego => .boxed
   | .source => .trueForm
 def view (_ : Layer) (s : Standing) := render s
-theorem standing_not_address (l : Layer) : view l .ego ≠ view l .source := by decide
+theorem standing_not_address (l : Layer) : view l .ego ≠ view l .source := by
+  cases l
+  decide
 theorem address_independence (l m : Layer) (s : Standing) : view l s = view m s := rfl
 def crp : Layer := 0
 def filter : Layer := 6
